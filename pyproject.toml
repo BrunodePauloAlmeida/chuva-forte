@@ -1,0 +1,25 @@
+[project]
+name = "chuva-forte"
+version = "0.1.0"
+description = "Quality-checked rain record, rain maps between gauges, IDF curves, a storm catalogue and rain-to-impact thresholds for Rio de Janeiro from Data.Rio open data."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["chuva_forte*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
